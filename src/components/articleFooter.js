@@ -40,7 +40,7 @@ const ArticleFooter = ({ classes, about, jointDept }) => (
           <p>
             Questions, comments or corrections? Email
             {' '}
-            <a href="mailto: projects@dailycal.org.">projects@dailycal.org</a>
+            <a href="mailto:projects@dailycal.org">projects@dailycal.org</a>
             . Code, data and text are open-source on
             {' '}
             <a href="https://github.com/dailycal-projects/dailycalprojects">GitHub</a>
