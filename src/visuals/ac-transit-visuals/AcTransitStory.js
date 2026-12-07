@@ -6,6 +6,7 @@ import ArticleFooter from '../../components/articleFooter';
 import logo from '../../images/dclogo.png';
 import Story from './components/story/Story';
 import { setHost } from './lib/host';
+import 'leaflet/dist/leaflet.css';
 import './styles/app.css';
 import './styles/story.css';
 import './styles/methodology.css';
